@@ -1,0 +1,16 @@
+# Main specification
+ * [Here](https://github.com/spiffe/spiffe/tree/master/standards)
+
+# Working documents
+ * [SIG-SPEC Meeting notes](https://docs.google.com/document/u/1/d/1WyB34qdYZSmC38NcQUH5_Qvjlt2TKgwZpfVU97qyNVA)
+ * [Federation](https://docs.google.com/document/d/1vqd63hK0VYQowbe5kkOREPe2VF7e-MLFwCOlxeBzUB4/edit)
+ * [Certificate transparency](https://docs.google.com/document/d/17VMDweeYqQIsy9NeS6Mvfg7psqzleszh-jFkhUhn0Vs)
+ * [SVID Claims](https://docs.google.com/document/d/1gfVGYmpcKyMKsR3VEVHY-df1VylPVRCdx5H87pwA9HQ)
+ * [Original proposal for SPIFFE](https://docs.google.com/document/d/1GjurNK2ROw4rXz-k-l68JtpGRkGj2fZcWqP6gksEriQ/edit)
+ * [SPIFFE and Kubernetes Compatibility](https://docs.google.com/document/d/14PFWpKHbXLxJwPn9NYYcUWGyO9d8HE1H_XAZ4Tz5K0E/edit)
+ * [SPIFFE IDs in Kubernetes](https://docs.google.com/document/d/19BDGrCRh9rjj09to1D2hlDJZXRuwOlY4hL5c4n7_bVc/edit)
+ * [Delegated attestation (never implemented)](https://docs.google.com/document/d/1LtxDr77lI0p3h6Q9tMrENO2It4kYFMz7Wg6CWc-0aCo/edit#heading=h.xgzisyin5pro)
+
+# Contribs
+ * [SPIRE Helm charts for NSM](https://github.com/networkservicemesh/networkservicemesh/tree/master/deployments/helm/nsm/charts/spire)
+ * [Github Emissary authz proxy](https://github.com/github/emissary)
