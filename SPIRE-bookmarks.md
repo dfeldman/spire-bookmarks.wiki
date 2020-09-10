@@ -14,3 +14,4 @@
 # Contribs
  * [SPIRE Helm charts for NSM](https://github.com/networkservicemesh/networkservicemesh/tree/master/deployments/helm/nsm/charts/spire)
  * [Github Emissary authz proxy](https://github.com/github/emissary)
+ * [SPIFFE gRPC auth](https://github.com/grpc/proposal/pull/98/files#diff-c8a585b004edb0d92c5991f0e3143afe)
