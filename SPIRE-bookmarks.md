@@ -11,7 +11,7 @@
  * [SPIFFE IDs in Kubernetes](https://docs.google.com/document/d/19BDGrCRh9rjj09to1D2hlDJZXRuwOlY4hL5c4n7_bVc/edit)
  * [Delegated attestation (never implemented)](https://docs.google.com/document/d/1LtxDr77lI0p3h6Q9tMrENO2It4kYFMz7Wg6CWc-0aCo/edit#heading=h.xgzisyin5pro)
  * [Datastore Rewrite](https://docs.google.com/document/d/1NI-4WOINMvZy6pYImvuWGq3mDyFQPLS6j_FL9NsH4R8/edit)
-
+ * [Handshake Service](https://docs.google.com/document/d/1NMcZtq231apzMG0HK2oIi9GjaWjwYyiI8E6aYfsOZU4/edit#heading=h.3mw39n5slo1i)
 # Contribs
  * [SPIRE Helm charts for NSM](https://github.com/networkservicemesh/networkservicemesh/tree/master/deployments/helm/nsm/charts/spire)
  * [Github Emissary authz proxy](https://github.com/github/emissary)
