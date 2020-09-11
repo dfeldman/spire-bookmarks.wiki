@@ -10,6 +10,7 @@
  * [SPIFFE and Kubernetes Compatibility](https://docs.google.com/document/d/14PFWpKHbXLxJwPn9NYYcUWGyO9d8HE1H_XAZ4Tz5K0E/edit)
  * [SPIFFE IDs in Kubernetes](https://docs.google.com/document/d/19BDGrCRh9rjj09to1D2hlDJZXRuwOlY4hL5c4n7_bVc/edit)
  * [Delegated attestation (never implemented)](https://docs.google.com/document/d/1LtxDr77lI0p3h6Q9tMrENO2It4kYFMz7Wg6CWc-0aCo/edit#heading=h.xgzisyin5pro)
+ * [Datastore Rewrite](https://docs.google.com/document/d/1NI-4WOINMvZy6pYImvuWGq3mDyFQPLS6j_FL9NsH4R8/edit)
 
 # Contribs
  * [SPIRE Helm charts for NSM](https://github.com/networkservicemesh/networkservicemesh/tree/master/deployments/helm/nsm/charts/spire)
