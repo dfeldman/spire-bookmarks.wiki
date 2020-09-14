@@ -13,7 +13,7 @@
  * [Transitive identity](https://docs.google.com/document/d/1fH8XkOKGXGrWy9uk-JXZbyksHejZ2CfB7h6YXetqG_w/edit)
  * [CircleCI Evaluation](https://docs.google.com/document/d/1Yh5E2i_5apod11JYm1z-nLRO4tTWEGp0SSBI9x6yytc/edit)
 
-# Old stuff of historical value
+# Old working documents of historical value
  * [Original proposal for SPIFFE](https://docs.google.com/document/d/1GjurNK2ROw4rXz-k-l68JtpGRkGj2fZcWqP6gksEriQ/edit)
  * [SPIFFE and Kubernetes Compatibility](https://docs.google.com/document/d/14PFWpKHbXLxJwPn9NYYcUWGyO9d8HE1H_XAZ4Tz5K0E/edit)
  * [Delegated attestation (never implemented)](https://docs.google.com/document/d/1LtxDr77lI0p3h6Q9tMrENO2It4kYFMz7Wg6CWc-0aCo/edit#heading=h.xgzisyin5pro)
@@ -22,3 +22,4 @@
  * [SPIRE Helm charts for NSM](https://github.com/networkservicemesh/networkservicemesh/tree/master/deployments/helm/nsm/charts/spire)
  * [Github Emissary authz proxy](https://github.com/github/emissary)
  * [SPIFFE gRPC auth](https://github.com/grpc/proposal/pull/98/files#diff-c8a585b004edb0d92c5991f0e3143afe)
+ * [Bloomberg TPM Node Attestor Plugin](https://github.com/bloomberg/spire-tpm-plugin)
