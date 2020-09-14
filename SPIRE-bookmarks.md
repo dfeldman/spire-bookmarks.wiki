@@ -1,4 +1,4 @@
-# Main specification
+# Main specification (everything that has been officially adopted)
  * [Here](https://github.com/spiffe/spiffe/tree/master/standards)
 
 # Working documents
