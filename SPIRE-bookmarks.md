@@ -1,4 +1,6 @@
-# Main specification (everything that has been officially adopted)
+This is just a page of links to relevant stuff in the SPIFFE and SPIRE projects. Feel free to add.
+
+# SPIFFE specification (everything that has been officially adopted)
  * [Here](https://github.com/spiffe/spiffe/tree/master/standards)
 
 # Meeting notes (long-lived documents)
