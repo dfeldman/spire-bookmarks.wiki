@@ -5,7 +5,7 @@ This is just a page of links to relevant stuff in the SPIFFE and SPIRE projects.
 
 # Meeting notes (long-lived documents)
  * [SIG-SPEC Meeting notes](https://docs.google.com/document/u/1/d/1WyB34qdYZSmC38NcQUH5_Qvjlt2TKgwZpfVU97qyNVA)
- * [SIG-SPIRE Meeting notes] (https://docs.google.com/document/d/1IgpCkvSRSoY9Xd16gFQJJ1KP8sLZ7EE39cEjBK_UIg4)
+ * [SIG-SPIRE Meeting notes](https://docs.google.com/document/d/1IgpCkvSRSoY9Xd16gFQJJ1KP8sLZ7EE39cEjBK_UIg4)
 
 # Google groups (Join to get a calendar invite for meetings)
  * [SIG-SPEC](https://groups.google.com/u/1/a/spiffe.io/g/sig-specification)
