@@ -1,8 +1,15 @@
 # Main specification (everything that has been officially adopted)
  * [Here](https://github.com/spiffe/spiffe/tree/master/standards)
 
-# Working documents
+# Meeting notes (long-lived documents)
  * [SIG-SPEC Meeting notes](https://docs.google.com/document/u/1/d/1WyB34qdYZSmC38NcQUH5_Qvjlt2TKgwZpfVU97qyNVA)
+ * [SIG-SPIRE Meeting notes] (https://docs.google.com/document/d/1IgpCkvSRSoY9Xd16gFQJJ1KP8sLZ7EE39cEjBK_UIg4
+
+# Google groups (Join to get a calendar invite for meetings)
+ * [SIG-SPEC](https://groups.google.com/u/1/a/spiffe.io/g/sig-specification)
+ * [SIG-SPIRE](https://groups.google.com/a/spiffe.io/g/sig-spire)
+
+# SPIFFE Working documents
  * [Federation](https://docs.google.com/document/d/1vqd63hK0VYQowbe5kkOREPe2VF7e-MLFwCOlxeBzUB4/edit)
  * [Certificate transparency](https://docs.google.com/document/d/17VMDweeYqQIsy9NeS6Mvfg7psqzleszh-jFkhUhn0Vs)
  * [SVID Claims](https://docs.google.com/document/d/1gfVGYmpcKyMKsR3VEVHY-df1VylPVRCdx5H87pwA9HQ)
@@ -12,13 +19,20 @@
  * [Handshake Service](https://docs.google.com/document/d/1NMcZtq231apzMG0HK2oIi9GjaWjwYyiI8E6aYfsOZU4/edit#heading=h.3mw39n5slo1i)
  * [Transitive identity](https://docs.google.com/document/d/1fH8XkOKGXGrWy9uk-JXZbyksHejZ2CfB7h6YXetqG_w/edit)
  * [CircleCI Evaluation](https://docs.google.com/document/d/1Yh5E2i_5apod11JYm1z-nLRO4tTWEGp0SSBI9x6yytc/edit)
+ * [Delegated attestation](https://docs.google.com/document/d/1LtxDr77lI0p3h6Q9tMrENO2It4kYFMz7Wg6CWc-0aCo/edit#heading=h.xgzisyin5pro)
+
+# SPIRE RFCs
+ * [Serverless architecture](https://github.com/spiffe/spire/issues/1843)
+ * [Registration Uniqueness Checks](https://github.com/spiffe/spire/issues/1653)
+ * [Break Glass Mode](https://github.com/spiffe/spire/issues/1542)
+ * [Agent determination of renewal times](https://github.com/spiffe/spire/issues/1447)
+ * [Allow upstream authorities to push updates downstream](https://github.com/spiffe/spire/issues/1444)
 
 # Old working documents of historical value
  * [Original proposal for SPIFFE](https://docs.google.com/document/d/1GjurNK2ROw4rXz-k-l68JtpGRkGj2fZcWqP6gksEriQ/edit)
  * [SPIFFE and Kubernetes Compatibility](https://docs.google.com/document/d/14PFWpKHbXLxJwPn9NYYcUWGyO9d8HE1H_XAZ4Tz5K0E/edit)
- * [Delegated attestation (never implemented)](https://docs.google.com/document/d/1LtxDr77lI0p3h6Q9tMrENO2It4kYFMz7Wg6CWc-0aCo/edit#heading=h.xgzisyin5pro)
 
-# Contribs
+# External Contribs
  * [SPIRE Helm charts for NSM](https://github.com/networkservicemesh/networkservicemesh/tree/master/deployments/helm/nsm/charts/spire)
  * [Github Emissary authz proxy](https://github.com/github/emissary)
  * [SPIFFE gRPC auth](https://github.com/grpc/proposal/pull/98/files#diff-c8a585b004edb0d92c5991f0e3143afe)
