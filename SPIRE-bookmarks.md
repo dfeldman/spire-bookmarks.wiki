@@ -12,7 +12,7 @@ This is just a page of links to relevant stuff in the SPIFFE and SPIRE projects.
  * [SIG-SPIRE](https://groups.google.com/a/spiffe.io/g/sig-spire)
 
 # SPIFFE Working documents
- * [Federation](https://docs.google.com/document/d/1vqd63hK0VYQowbe5kkOREPe2VF7e-MLFwCOlxeBzUB4/edit)
+ * [Federation](https://docs.google.com/document/d/1ARs9dplNpw8MBtWwfVp4yInW9lK_fIYxGbP42Wuxeus/edit)
  * [Certificate transparency](https://docs.google.com/document/d/17VMDweeYqQIsy9NeS6Mvfg7psqzleszh-jFkhUhn0Vs)
  * [SVID Claims](https://docs.google.com/document/d/1gfVGYmpcKyMKsR3VEVHY-df1VylPVRCdx5H87pwA9HQ)
  * [Which Kubernetes approach to use](https://docs.google.com/document/d/1DGHVw3n3w1YrXzGazjx-Qw6Mi44eoaSUJyqQuRqbyec/edit#heading=h.cnbkq0nkkegy)
