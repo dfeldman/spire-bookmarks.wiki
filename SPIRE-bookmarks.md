@@ -29,17 +29,18 @@ This is just a page of links to relevant stuff in the SPIFFE and SPIRE projects.
  * [Break Glass Mode](https://github.com/spiffe/spire/issues/1542)
  * [Agent determination of renewal times](https://github.com/spiffe/spire/issues/1447)
  * [Allow upstream authorities to push updates downstream](https://github.com/spiffe/spire/issues/1444)
+ * [JWT Key Type configuration](https://github.com/spiffe/spire/pull/1991)
 
 # Old working documents of historical value
  * [Original proposal for SPIFFE](https://docs.google.com/document/d/1GjurNK2ROw4rXz-k-l68JtpGRkGj2fZcWqP6gksEriQ/edit)
  * [SPIFFE and Kubernetes Compatibility](https://docs.google.com/document/d/14PFWpKHbXLxJwPn9NYYcUWGyO9d8HE1H_XAZ4Tz5K0E/edit)
 
 # Learning Materials
- * [Book](https://thebottomturtle.io/Solving-the-bottom-turtle-SPIFFE-SPIRE-Book.pdf )
+ * [Book](https://thebottomturtle.io/Solving-the-bottom-turtle-SPIFFE-SPIRE-Book.pdf ) 
  * [HPE Hack Shack 1](https://hackshack.hpedev.io/replays/4) 
  * [HPE Hack Shack 2]( https://hackshack.hpedev.io/replays/6) 
  * [HPE Hack Shack 3](https://hackshack.hpedev.io/replays/5) 
- * [Katacoda]( http://katacoda.com/hpe-spire )
+ * [Katacoda]( http://katacoda.com/hpe-spire ) 
 
 # External Contribs
  * [SPIRE Helm charts for NSM](https://github.com/networkservicemesh/networkservicemesh/tree/master/deployments/helm/nsm/charts/spire)
