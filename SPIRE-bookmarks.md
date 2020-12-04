@@ -40,20 +40,13 @@ This is just a page of links to relevant stuff in the SPIFFE and SPIRE projects.
 # Learning Materials
  * [Book](https://thebottomturtle.io/Solving-the-bottom-turtle-SPIFFE-SPIRE-Book.pdf ) 
  * [HPE Hack Shack 1](https://hackshack.hpedev.io/replays/4 ) 
-
-
-
-
-
+ * [HPE](https://hackshack.hpedev.io/replays/6) 
  * [HPE Hack Shack 3](https://hackshack.hpedev.io/replays/5 ) 
-
-
  * [Katacoda]( http://katacoda.com/hpe-spire ) 
 
 # External Contribs
  * [SPIRE Helm charts for NSM](https://github.com/networkservicemesh/networkservicemesh/tree/master/deployments/helm/nsm/charts/spire)
  * [Github Emissary authz proxy](https://github.com/github/emissary)
- * [HPE](https://hackshack.hpedev.io) 
 
 ( https://hackshack.hpedev.io/) 
  * [SPIFFE gRPC auth](https://github.com/grpc/proposal/pull/98/files#diff-c8a585b004edb0d92c5991f0e3143afe)
