@@ -53,6 +53,8 @@ This is just a page of links to relevant stuff in the SPIFFE and SPIRE projects.
 # External Contribs
  * [SPIRE Helm charts for NSM](https://github.com/networkservicemesh/networkservicemesh/tree/master/deployments/helm/nsm/charts/spire)
  * [Github Emissary authz proxy](https://github.com/github/emissary)
- * [HPE]( https://hackshack.hpedev.io/) 
+ * [HPE](https://hackshack.hpedev.io) 
+
+( https://hackshack.hpedev.io/) 
  * [SPIFFE gRPC auth](https://github.com/grpc/proposal/pull/98/files#diff-c8a585b004edb0d92c5991f0e3143afe)
  * [Bloomberg TPM Node Attestor Plugin](https://github.com/bloomberg/spire-tpm-plugin)
