@@ -42,6 +42,8 @@ This is just a page of links to relevant stuff in the SPIFFE and SPIRE projects.
  * [HPE Hack Shack 1](https://hackshack.hpedev.io/replays/4 ) 
  * [HPE Hack Shack 2]( https://hackshack.hpedev.io/replays/6 ) 
  * [HPE Hack Shack 3](https://hackshack.hpedev.io/replays/5 ) 
+
+
  * [Katacoda]( http://katacoda.com/hpe-spire ) 
 
 # External Contribs
