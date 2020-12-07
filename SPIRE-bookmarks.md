@@ -40,7 +40,7 @@ This is just a page of links to relevant stuff in the SPIFFE and SPIRE projects.
 
 # Learning Materials
  * ["Solving the Bottom Turtle" Book](https://thebottomturtle.io/Solving-the-bottom-turtle-SPIFFE-SPIRE-Book.pdf )
- * ["Zero Trust Networks" Book](https://www.oreilly.com/library/view/zero-trust-networks/9781491962183/ch01.html)
+ * ["Zero Trust Networks" Book](https://www.oreilly.com/library/view/zero-trust-networks/9781491962183/ch01.html) (this was the inspiration for SPIFFE/SPIRE, but does not talk about SPIFFE/SPIRE)
  * [HPE Hack Shack 1](https://hackshack.hpedev.io/replays/4) 
  * [HPE Hack Shack 2](https://hackshack.hpedev.io/replays/6)
  * [HPE Hack Shack 3](https://hackshack.hpedev.io/replays/5) 
