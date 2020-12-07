@@ -39,7 +39,8 @@ This is just a page of links to relevant stuff in the SPIFFE and SPIRE projects.
  * [SPIFFE and Kubernetes Compatibility](https://docs.google.com/document/d/14PFWpKHbXLxJwPn9NYYcUWGyO9d8HE1H_XAZ4Tz5K0E/edit) (Note: the adopted version is completely different from this proposal)
 
 # Learning Materials
- * [Book](https://thebottomturtle.io/Solving-the-bottom-turtle-SPIFFE-SPIRE-Book.pdf ) 
+ * ["Solving the Bottom Turtle" Book](https://thebottomturtle.io/Solving-the-bottom-turtle-SPIFFE-SPIRE-Book.pdf )
+ * ["Zero Trust Networks" Book](https://www.oreilly.com/library/view/zero-trust-networks/9781491962183/ch01.html)
  * [HPE Hack Shack 1](https://hackshack.hpedev.io/replays/4) 
  * [HPE Hack Shack 2](https://hackshack.hpedev.io/replays/6)
  * [HPE Hack Shack 3](https://hackshack.hpedev.io/replays/5) 
