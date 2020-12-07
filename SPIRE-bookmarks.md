@@ -31,6 +31,7 @@ This is just a page of links to relevant stuff in the SPIFFE and SPIRE projects.
  * [Break Glass Mode](https://github.com/spiffe/spire/issues/1542)
  * [Agent determination of renewal times](https://github.com/spiffe/spire/issues/1447)
  * [Allow upstream authorities to push updates downstream](https://github.com/spiffe/spire/issues/1444)
+ * [Confidential workloads](https://github.com/spiffe/spire/issues/1989)
  * [JWT Key Type configuration](https://github.com/spiffe/spire/pull/1991)
 
 # Old working documents of historical value
